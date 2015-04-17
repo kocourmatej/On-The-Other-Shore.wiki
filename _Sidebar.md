@@ -1,1 +1,3 @@
-asd
+Contact us: 
+
+kocourmatej@centrum.cz
